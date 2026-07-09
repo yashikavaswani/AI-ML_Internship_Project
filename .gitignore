@@ -1,0 +1,25 @@
+# ----- Data -----
+data/
+*.csv
+
+# ----- Generated outputs -----
+output/
+visualizations/
+*.png
+*.txt
+!requirements.txt
+
+# ----- Python -----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# ----- OS/editor cruft -----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
